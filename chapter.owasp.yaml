@@ -1,0 +1,28 @@
+leaders:
+  - name: Kouti Divine
+    email: kouti.divine@owasp.org
+    github: divine016
+  - name: Ramsey Ibe Bende Ndive
+    email: ramsey.ibe@owasp.org
+    github: agent-skywalker
+  - name: Tambe Salome Ntoh
+    email: tambe.salome@owasp.org
+    github: giftcup
+location:
+  country: Cameroon
+  country_code: CM
+  region: South West Region
+  city: Buea
+  latitude: 4.1567895
+  longitude: 9.2315915
+meetup_group: OWASP-Buea
+name: OWASP Buea
+repositories:
+  - name: www-chapter-buea
+    url: https://github.com/OWASP/www-chapter-buea
+    description: OWASP Foundation Web Repository
+tags:
+  - buea
+  - custom-tag-1
+  - custom-tag-2
+website: https://owasp.org/www-chapter-buea

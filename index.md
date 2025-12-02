@@ -26,35 +26,27 @@ The chapter leaders are <a href="mailto:kouti.divinen@owasp.org">Kouti Divine</a
 Next Meeting/Event <!-- You should keep this section as it will populate your meetup events -->
 ---------------------
 
-## Event: [OWASP Buea Chapter Meeting - June 2025 (Online)]()
+## Event: [University of Buea Cybersecurity Club Open Door Day 2025]()
 
 **Group: [Buea](https://owasp.org/www-chapter-buea/)**
 
-**Time: 21:00 (WAT)** 
+**Time: 8:00 (WAT)** 
 
-**Link: [https://www.meetup.com/owasp-buea-chapter/events/308313304](https://www.meetup.com/owasp-buea-chapter/events/308313304)**
+**Link: [https://www.meetup.com/owasp-buea-chapter/events](https://www.meetup.com/owasp-buea-chapter/events/312265480)**
 
-**Description:** We’re excited to kick off OWASP Buea Chapter meetups for 2025! This will be our first session of the year, and we’re inviting developers, security professionals, students, and tech enthusiasts to join us for a practical and insightful virtual meetup. This session will focus on the growing importance of web and mobile application security. As more financial services and everyday tools move online especially in the banking and fintech space understanding how to secure these applications is no longer optional. We'll explore real-world security issues and how attackers exploit them, using a deliberately vulnerable banking application developed by Al-Amir Badmus. We’ll also take some time to reintroduce the OWASP Buea Chapter, meet the chapter leaders, and talk about what’s planned for the rest of the year.
+**Description:** Ready to stop reading about exploits and start seeing them live? 🛡️💻
+OWASP Buea is thrilled to announce our major collaboration with the University of Buea Cybersecurity Club (UB-CSC) for their Open Door Day 2025! We are joining forces to provide a fantastic mix of essential application security knowledge and high-stakes hacking challenges.
+This is your opportunity to learn the absolute essentials of AppSec from the OWASP team, then immediately put that knowledge to the test in a real-world scenario.
 
-Agenda
+What to Expect
+- OWASP Top 10 Live Demo: An expert session from the OWASP Buea team, providing practical demonstrations on identifying, exploiting, and mitigating critical web application vulnerabilities.
+- High-Stakes CTF Challenge: Test your individual grit in a jeopardy-style Capture the Flag competition across Web, Crypto, and Forensics categories, powered by Hack The Box.
+- Ethical Hacking Challenge: Team up to perform a full simulated penetration test against a controlled system.
+- Networking: Connect with security enthusiasts, industry sponsors, and students from across the region.
+- Prizes: Compete for amazing prizes, including Hack The Box access and exclusive swag for top performers in both challenges.
 
-  Welcome & Chapter Vision for 2025
-    Meet the three OWASP Buea Chapter leaders and get a quick overview of the chapter’s mission, what we stand for, and the kind of activities we’re planning this year.
-  What is OWASP?
-    A short introduction for those new to the community. What OWASP does globally, why it matters, and how you can get involved locally and remotely.
-  Demo Session – Exploring OWASP Top 10 Vulnerabilities
-    Using a real-world inspired, intentionally vulnerable banking app, we’ll walk through several common issues from the OWASP Top 10. Expect to see practical examples of:
-    Insecure APIs
-    Broken access controls
-    Injection vulnerabilities
-    And more
-
-We’ll also look at how to detect these issues and discuss best practices for building more secure apps especially in environments where mobile and API-based architectures are the norm.
-Why attend?
-    Get hands-on exposure to real security issues developers and testers face today
-    Understand how OWASP tools and projects can support your learning or organization
-    Meet like-minded professionals and grow your network in the security space
-    Learn how to contribute to the chapter or OWASP projects
+Whether you're a student looking to transition from theory to practice, a developer aiming to build more secure code, or a security pro who loves a good challenge, this event is for you.
+👉 All skill levels welcome – come to learn, compete, and connect!
 
 Please RSVP and spread the word
 We’re building a strong security community in Buea and beyond. Whether you’re here to learn, contribute, or just stay updated this meetup is for you.
